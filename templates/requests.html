@@ -1,0 +1,13 @@
+<h1>All Requests</h1>
+<a href="/">Home</a> | <a href="/submit">New request</a>
+<table border="1" cellpadding="6">
+  <tr><th>ID</th><th>Title</th><th>Status</th><th>Created</th></tr>
+  {% for r in requests %}
+  <tr>
+    <td>{{ r.id }}</td>
+    <td>{{ r.title }}</td>
+    <td>{{ r.status }}</td>
+    <td>{{ r.created_at }}</td>
+  </tr>
+  {% endfor %}
+</table>
